@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 36 33% 92%; /* Warm Sand */
+    --foreground: 0 0% 23%; /* Charcoal */
+
+    --card: 36 33% 92%;
+    --card-foreground: 0 0% 23%;
+
+    --popover: 36 33% 92%;
+    --popover-foreground: 0 0% 23%;
+
+    --primary: 100 14% 43%; /* Deep Olive */
+    --primary-foreground: 36 33% 92%; /* Warm Sand */
+
+    --secondary: 104 18% 80%; /* Soft Sage */
+    --secondary-foreground: 0 0% 23%; /* Charcoal */
+
+    --muted: 104 18% 80%; /* Soft Sage */
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 17 43% 58%; /* Terracotta */
+    --accent-foreground: 36 33% 92%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 104 18% 80%;
+    --input: 104 18% 80%;
+    --ring: 100 14% 43%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 23%; /* Charcoal */
+    --foreground: 36 33% 92%; /* Warm Sand */
+
+    --card: 0 0% 23%;
+    --card-foreground: 36 33% 92%;
+
+    --popover: 0 0% 23%;
+    --popover-foreground: 36 33% 92%;
+
+    --primary: 100 14% 43%; /* Deep Olive */
+    --primary-foreground: 36 33% 92%;
+
+    --secondary: 104 18% 30%; /* Darker Sage */
+    --secondary-foreground: 36 33% 92%;
+
+    --muted: 104 18% 30%;
+    --muted-foreground: 36 33% 70%;
+
+    --accent: 17 43% 58%; /* Terracotta */
+    --accent-foreground: 36 33% 92%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 36 33% 92%;
+
+    --border: 104 18% 30%;
+    --input: 104 18% 30%;
+    --ring: 100 14% 43%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
